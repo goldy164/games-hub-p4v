@@ -19,268 +19,184 @@
             --thanks-border: #3b82f6;
             --guide-alert-bg: rgba(59, 130, 246, 0.15);
             --guide-alert-border: #3b82f6;
+            --success-bg: rgba(34, 197, 94, 0.1);
+            --success-border: #22c55e;
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-main);
             padding: 20px;
-            line-height: 1.6;
+            line-height: 1.8;
         }
-
         nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 30px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            margin-bottom: 30px;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 15px 30px; background-color: var(--card-bg);
+            border: 1px solid var(--border); border-radius: 10px;
+            margin-bottom: 30px; gap: 12px; flex-wrap: wrap;
         }
-
-        .logo {
-            font-size: 1.3rem;
-            font-weight: bold;
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        .back-btn {
-            color: var(--text-muted);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-
-        .back-btn:hover {
-            color: var(--accent);
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            color: #ffffff;
-            margin-bottom: 10px;
-            font-size: 2.2rem;
-        }
-
-        .subtitle {
-            color: var(--text-muted);
-            margin-bottom: 20px;
-            font-size: 1.1rem;
-        }
-
-        /* سطر التوجيه لقسم الشروحات والأدلة */
+        .logo { font-size: 1.3rem; font-weight: bold; color: var(--accent); text-decoration: none; }
+        .back-btn { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+        .back-btn:hover { color: var(--accent); }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { color: #fff; margin-bottom: 10px; font-size: 2.2rem; }
+        .subtitle { color: var(--text-muted); margin-bottom: 20px; font-size: 1.1rem; }
         .guide-alert {
-            background-color: var(--guide-alert-bg);
-            border: 1px solid var(--guide-alert-border);
-            border-radius: 12px;
-            padding: 15px 20px;
-            margin-bottom: 25px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
+            background: var(--guide-alert-bg); border: 1px solid var(--guide-alert-border);
+            border-radius: 12px; padding: 15px 20px; margin-bottom: 25px;
+            display: flex; justify-content: space-between; align-items: center;
+            flex-wrap: wrap; gap: 10px;
         }
-
-        .guide-alert p {
-            color: #93c5fd;
-            margin: 0;
-            font-weight: 500;
-        }
-
+        .guide-alert p { color: #93c5fd; margin: 0; font-weight: 500; }
         .guide-alert a {
-            background-color: var(--accent);
-            color: white;
-            padding: 8px 16px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.2s;
+            background: var(--accent); color: white; padding: 8px 16px;
+            border-radius: 6px; text-decoration: none; font-size: .9rem;
         }
-
-        .guide-alert a:hover {
-            background-color: #2563eb;
+        .guide-alert a:hover, .btn-link:hover { background: #2563eb; }
+        .thanks-box, .reassurance-box, .success-box, .content-box {
+            border-radius: 12px; padding: 20px; margin-bottom: 25px;
         }
-
         .thanks-box {
-            background-color: var(--thanks-bg);
-            border: 1px solid var(--thanks-border);
-            border-radius: 12px;
-            padding: 20px;
-            margin-bottom: 25px;
-            color: #93c5fd;
+            background: var(--thanks-bg); border: 1px solid var(--thanks-border); color: #93c5fd;
         }
-
-        .thanks-box h3 {
-            margin-bottom: 8px;
-            color: #60a5fa;
-        }
-
+        .thanks-box h3 { margin-bottom: 8px; color: #60a5fa; }
         .reassurance-box {
-            background-color: var(--warning-bg);
-            border: 1px solid var(--warning-border);
-            border-radius: 12px;
-            padding: 20px;
-            margin-bottom: 30px;
-            color: #fde047;
+            background: var(--warning-bg); border: 1px solid var(--warning-border); color: #fde047;
         }
-
-        .reassurance-box h3 {
-            margin-bottom: 8px;
+        .reassurance-box h3 { margin-bottom: 8px; }
+        .success-box {
+            background: var(--success-bg); border: 1px solid var(--success-border); color: #bbf7d0;
         }
-
-        .content-box {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 30px;
-            margin-bottom: 25px;
-        }
-
+        .content-box { background: var(--card-bg); border: 1px solid var(--border); padding: 30px; }
         .content-box h2 {
-            color: var(--accent);
-            margin-bottom: 15px;
-            font-size: 1.4rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
+            color: var(--accent); margin-bottom: 15px; font-size: 1.4rem;
+            border-bottom: 1px solid var(--border); padding-bottom: 10px;
         }
-
-        ul {
-            padding-right: 20px;
-            color: var(--text-muted);
-        }
-
-        li {
-            margin-bottom: 12px;
-        }
-
-        strong {
-            color: var(--text-main);
-        }
-
+        ul { padding-right: 22px; color: var(--text-muted); }
+        li { margin-bottom: 10px; }
+        p { margin-bottom: 10px; }
+        strong { color: var(--text-main); }
         code {
-            background-color: #1f2937;
-            padding: 2px 6px;
-            border-radius: 4px;
-            color: #60a5fa;
-            font-family: monospace;
+            background: #1f2937; padding: 2px 6px; border-radius: 4px;
+            color: #60a5fa; font-family: monospace; direction: ltr; display: inline-block;
         }
-
+        a { overflow-wrap: anywhere; }
         .btn-link {
-            display: inline-block;
-            background-color: var(--accent);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 6px;
-            text-decoration: none;
-            margin-top: 15px;
-            transition: background-color 0.2s, box-shadow 0.2s;
-            font-weight: bold;
+            display: inline-block; background: var(--accent); color: white;
+            padding: 12px 24px; border-radius: 6px; text-decoration: none;
+            margin-top: 10px; font-weight: bold; transition: background-color .2s, box-shadow .2s;
         }
-
-        .btn-link:hover {
-            background-color: #2563eb;
-            box-shadow: 0 0 15px var(--accent-glow);
+        .btn-link:hover { box-shadow: 0 0 15px var(--accent-glow); }
+        .source-links a { color: #93c5fd; }
+        .last-updated { color: var(--text-muted); font-size: .9rem; text-align: center; margin: 25px 0 10px; }
+        @media (max-width: 600px) {
+            body { padding: 12px; }
+            nav { padding: 14px 18px; }
+            h1 { font-size: 1.7rem; }
+            .content-box { padding: 20px; }
         }
     </style>
 </head>
 <body>
+<div class="container">
+    <nav>
+        <a href="index.html" class="logo">🎮 GameHub</a>
+        <a href="versions.html" class="back-btn">← العودة لاختيار الإصدارات</a>
+    </nav>
 
-    <div class="container">
-        <!-- شريط التنقل -->
-        <nav>
-            <a href="index.html" class="logo">🎮 GameHub</a>
-            <a href="versions.html" class="back-btn">← العودة لاختيار الإصدارات</a>
-        </nav>
+    <h1>دليل PS4 (إصدار 5.05)</h1>
+    <p class="subtitle">مراجعة محدثة لمعلومات التوافق والمميزات والقيود الخاصة بإصدار 5.05.</p>
 
-        <h1>دليل تعديل الـ PS4 (إصدار 5.05)</h1>
-        <p class="subtitle">التعديل الأسطوري الأكثر استقراراً، يتم بالكامل عبر المتصفح بدون أي فلاشة USB.</p>
-
-        <!-- سطر التوجيه لقسم الشروحات لو مش عارف حاجة -->
-        <div class="guide-alert">
-            <p>🤔 مش عارف معاني الأزرار والاختصارات جوه الاستضافة؟</p>
-            <a href="guides.html">📖 روح لقسم الشروحات والأدلة</a>
-        </div>
-
-        <!-- شكر خاص -->
-        <div class="thanks-box">
-            <h3>⭐ شكر خاص وتقدير:</h3>
-            <p>شكر خاص للمطور <strong>Karo</strong> على استضافاته الممتازة، ولكل المطورين الذين ساهموا في جعل إصدار 5.05 هو الأنسب والأكثر استقراراً في تاريخ تعديل الـ PS4.</p>
-        </div>
-
-        <!-- صندوق الملاحظة -->
-        <div class="reassurance-box">
-            <h3>💡 لماذا يُعتبر إصدار 5.05 الأفضل؟</h3>
-            <p>يتميز هذا الإصدار بنسبة نجاح عالية جداً للثغرة ونادراً ما يحدث إعادة تشغيل إجباري (Kernel Panic)، ولا يتطلب أي فلاشات خارجية لتنفيذه.</p>
-        </div>
-
-        <!-- الخطوة الأولى: التحقق من إصدار الجهاز -->
-        <div class="content-box">
-            <h2>1. تحقق من إصدار جهازك (خطوة أساسية)</h2>
-            <p>تأكد بدقة أن جهازك على الإصدار المطلوب قبل الشروع في الخطوات:</p>
-            <ul>
-                <li>من القائمة الرئيسية، ادخل على <strong>Settings</strong> (الإعدادات).</li>
-                <li>انزل إلى أسفل القائمة واختار <strong>System</strong> (النظام).</li>
-                <li>اختر <strong>System Information</strong> (معلومات النظام).</li>
-                <li>تأكد تماماً أن خانة <strong>System Software</strong> تُظهر الرقم <strong>5.05</strong>.</li>
-            </ul>
-        </div>
-
-        <!-- الخطوة الثانية: حماية الجهاز بـ DNS -->
-        <div class="content-box">
-            <h2>2. حجب التحديثات الرسمية بـ DNS (أمان تام)</h2>
-            <p>لمنع سوني من تحميل أي تحديث تلقائي بالغلط:</p>
-            <ul>
-                <li>توجه إلى <strong>Settings</strong> ثم <strong>Network</strong> ثم <strong>Set Up Internet Connection</strong>.</li>
-                <li>اختر طريقة الاتصال الخاصة بك واجعل الإعداد <strong>Custom</strong>.</li>
-                <li>عند إعدادات الـ DNS اختر <strong>Manual</strong> وضع القيم الآتية:
-                    <ul>
-                        <li><strong>Primary DNS:</strong> <code>165.227.83.145</code></li>
-                        <li><strong>Secondary DNS:</strong> اتركه فارغاً أو اضبطه على <code>0.0.0.0</code></li>
-                    </ul>
-                </li>
-                <li>تابع باقي الخطوات باختيار Automatic و Do Not Use لإنهاء الإعداد بنجاح.</li>
-            </ul>
-        </div>
-
-        <!-- الخطوة الثالثة: فهم خيارات استضافة Karo لإصدار 5.05 -->
-        <div class="content-box">
-            <h2>3. دليلك لاختيارات استجيابة Karo لإصدار 5.05</h2>
-            <p>عند فتح استضافة Karo وقسم 5.05، ستجد عدة خيارات رئيسية، وإليك معانيها بدقة:</p>
-            <ul>
-                <li><strong>5.05 / MIRA / GoldHEN:</strong> الخيار الشامل لتفعيل أدوات التعديل، ويوصى دائماً باعتماد خيار <strong>GoldHEN</strong> الحديث والمستقر لسهولة تثبيت الألعاب وإدارتها.</li>
-                <li><strong>Hen v2.1.3 / v2.1.4:</strong> النسخ الكلاسيكية القديمة للـ Hen (نادراً ما تُستخدم الآن بعد توفر GoldHEN المدمج والمطور).</li>
-                <li><strong>Dumper:</strong> خيار متخصص لاستخراج وفك الألعاب الأصلية الموجودة على الجهاز إلى ملفات PKG (مفيد للمطورين وصناع المحتوى).</li>
-                <li><strong>Updates Blocker:</strong> أداة إضافية للتأكد من تعطيل ملفات التحديث المؤقتة في النظام.</li>
-            </ul>
-        </div>
-
-        <!-- الخطوة الرابعة: طريقة التنفيذ -->
-        <div class="content-box">
-            <h2>4. خطوات تفعيل الثغرة نهائياً</h2>
-            <ul>
-                <li>افتح متصفح الإنترنت (Browser) في جهاز البلايستيشن بعد التأكد من اتصال الإنترنت وتفعيل الـ DNS.</li>
-                <li>انتقل إلى موقع الاستضافة الشهير الخاص بـ Karo.</li>
-                <li>اضغط على خيار <strong>5.05</strong> ثم اختر زر <strong>GoldHEN</strong> (أو الإصدار المناسب لك).</li>
-                <li>انتظر ثوانٍ معدودة حتى تكتمل عملية تحميل الثغرة، وستظهر لك رسالة النجاح (مثل <code>Done</code> أو إشعار تفعيل الـ GoldHEN بنجاح).</li>
-            </ul>
-            <br>
-            <a href="http://karo218.ir" target="_blank" class="btn-link">🔗 الانتقال المباشر لاستضافة Karo</a>
-        </div>
-
+    <div class="guide-alert">
+        <p>🤔 محتاج تفهم المصطلحات والاختصارات المستخدمة في الأدلة؟</p>
+        <a href="guides.html">📖 روح لقسم الشروحات والأدلة</a>
     </div>
 
+    <div class="thanks-box">
+        <h3>⭐ تقدير للمطورين</h3>
+        <p>كل الشكر للمطورين والباحثين الذين ساهموا في تطوير مشهد Homebrew على PS4، ومنهم Karo ومجتمع المطورين. إصدار 5.05 معروف بأدائه الجيد ومعدل نجاحه المرتفع مقارنةً بإصدارات كثيرة أخرى، ولذلك يُعد من الإصدارات المرجعية في مجتمع التعديل.</p>
+    </div>
+
+    <div class="success-box">
+        <h3>✓ ملخص التوافق</h3>
+        <p><strong>5.05 مدعوم من GoldHEN</strong>، ويمكن استخدام طريقة تعتمد على متصفح الجهاز أو User Guide دون الحاجة إلى USB في المسار المعتاد لهذا الإصدار. راجع دائمًا صفحة الإصدارات الرسمية لمعرفة أحدث إصدار متوافق بدل الاعتماد على رقم قديم مكتوب في دليل ثابت.</p>
+    </div>
+
+    <div class="reassurance-box">
+        <h3>⚠️ مهم قبل البدء</h3>
+        <p>التعديل ليس دائمًا: بعد إيقاف تشغيل الجهاز أو إعادة تشغيله ستحتاج عادةً إلى إعادة تفعيل الـ jailbreak. وقد تحدث أخطاء مثل عدم كفاية الذاكرة أو تجمد الجهاز أو Kernel Panic؛ لذلك لا توجد نسبة نجاح مضمونة، ولا يصح وصف العملية بأنها خالية من المشاكل.</p>
+    </div>
+
+    <div class="content-box">
+        <h2>1. ما الذي يميز Firmware 5.05؟</h2>
+        <ul>
+            <li><strong>استقرار جيد:</strong> تصنفه مراجع مجتمع PS4 ضمن الإصدارات المعروفة بمستوى أداء ونجاح جيد جدًا.</li>
+            <li><strong>طريقة متصفح:</strong> المسار التقليدي لهذا الإصدار يعتمد على WebKit من خلال المتصفح أو User Guide، ولا يحتاج USB بالطريقة الأساسية.</li>
+            <li><strong>دعم GoldHEN:</strong> صفحة GoldHEN الرسمية تدرج Firmware 5.05 ضمن الإصدارات المدعومة.</li>
+            <li><strong>مجتمع ومراجع قديمة:</strong> تتوفر له شروحات وأدوات كثيرة بسبب استخدامه الواسع.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>2. عيوب وقيود إصدار 5.05</h2>
+        <ul>
+            <li><strong>إعادة التفعيل بعد إعادة التشغيل:</strong> الـ jailbreak لا يبقى فعالًا بشكل دائم؛ ستحتاج إلى تشغيله مرة أخرى بعد Restart أو إيقاف الجهاز بالكامل.</li>
+            <li><strong>احتمال حدوث Crash:</strong> قد تظهر رسالة Not enough memory أو يتجمد الجهاز أو يعيد التشغيل نفسه أثناء محاولة التفعيل. هذا لا يعني بالضرورة وجود عطل دائم، لكنه يظل احتمالًا يجب معرفته.</li>
+            <li><strong>توافق الألعاب:</strong> بعض الألعاب الأحدث قد تحتاج إلى تحديثات توافق (Backports) مناسبة لإصدار النظام، وقد لا تتوفر لكل لعبة.</li>
+            <li><strong>ليس أحدث Firmware:</strong> بعض الأدوات أو الإصدارات الحديثة قد لا تدعم 5.05، لذلك افحص توافق كل أداة على حدة.</li>
+            <li><strong>الاعتماد على الاستضافة:</strong> مواقع الاستضافة قد تتغير أو تتوقف أو تتغير خياراتها؛ لا تعتمد على لقطة شاشة قديمة أو شرح غير محدث.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>3. التأكد من إصدار جهازك</h2>
+        <p>يمكنك معرفة إصدار النظام من واجهة PS4 نفسها:</p>
+        <ul>
+            <li>افتح <strong>Settings</strong> (الإعدادات).</li>
+            <li>انتقل إلى <strong>System</strong> (النظام).</li>
+            <li>افتح <strong>System Information</strong> (معلومات النظام).</li>
+            <li>راجع قيمة <strong>System Software</strong> وتأكد أنها <strong>5.05</strong>.</li>
+        </ul>
+        <p>هذه الصفحة مخصصة لمعلومات Firmware 5.05 تحديدًا؛ لا تطبق خيارات إصدار آخر على جهازك لمجرد تشابه الأسماء.</p>
+    </div>
+
+    <div class="content-box">
+        <h2>4. DNS وحجب تحديثات النظام</h2>
+        <p>يمكن استخدام DNS مخصص للمساعدة في حجب اتصالات خوادم Sony المتعلقة بالتحديثات، لكن يجب فهم حدوده:</p>
+        <ul>
+            <li>من العناوين المذكورة في مراجع المجتمع: <code>62.210.38.117</code>، مع ترك DNS الثانوي فارغًا وفق الدليل المرجعي.</li>
+            <li>يوجد أيضًا عنوان Al Azif البديل: <code>165.227.83.145</code>، والثانوي <code>192.241.221.79</code>.</li>
+            <li><strong>DNS ليس ضمانًا كاملًا:</strong> قد تمنع بعض شركات الإنترنت استخدام DNS مخصص أو تتجاوز إعداداته، كما أن بعض التطبيقات قد تستخدم طرق اتصال مختلفة.</li>
+            <li>قد يؤدي حجب خوادم Sony إلى تعطيل بعض وظائف الاتصال أو تحديثات الألعاب. وإذا غيرت الشبكة، فقد تحتاج إلى مراجعة إعدادات DNS من جديد.</li>
+        </ul>
+        <p>لا تعتبر DNS بديلًا عن الانتباه لرسائل تحديث النظام، ولا توافق على تحديث Firmware دون التأكد من أنك تريد ذلك.</p>
+    </div>
+
+    <div class="content-box">
+        <h2>5. معلومات استضافة Karo لإصدار 5.05</h2>
+        <p>تختلف خيارات الاستضافة حسب تحديث الموقع، لذلك لا تعتمد على أسماء أزرار قديمة. وفق دليل ConsoleMods الحالي، الخيار المشار إليه لإصدار <strong>5.05</strong> في استضافة Karo هو <strong>G2AllPro</strong>، بينما قد يظهر GoldHEN كخيار مباشر لإصدارات أخرى مثل 6.72.</p>
+        <ul>
+            <li><strong>GoldHEN:</strong> أداة Homebrew Enabler تضيف وظائف وميزات إلى النظام بعد نجاح الاستغلال؛ وهي ليست Firmware مستقلًا.</li>
+            <li><strong>G2AllPro:</strong> اسم خيار أو مسار في استضافة Karo، وليس اسم إصدار Firmware.</li>
+            <li><strong>خيارات الاستضافة تتغير:</strong> راجع تعليمات الصفحة نفسها ودليلًا حديثًا قبل اختيار أي عنصر.</li>
+        </ul>
+        <a href="https://karo218.ir" target="_blank" rel="noopener noreferrer" class="btn-link">🔗 فتح استضافة Karo</a>
+    </div>
+
+    <div class="content-box source-links">
+        <h2>6. المصادر والمراجع</h2>
+        <p>تمت مراجعة المعلومات في هذه الصفحة بالرجوع إلى المصادر التالية:</p>
+        <ul>
+            <li><a href="https://consolemods.org/wiki/PS4:Standard_Jailbreak" target="_blank" rel="noopener noreferrer">ConsoleMods – Standard Jailbreak</a> (معلومات Karo وملاحظات استكشاف الأخطاء).</li>
+            <li><a href="https://consolemods.org/wiki/PS4:FAQ" target="_blank" rel="noopener noreferrer">ConsoleMods – FAQ</a> (الاستقرار، إعادة التفعيل، ومشاكل Kernel Panic).</li>
+            <li><a href="https://consolemods.org/wiki/Ps4_getting_started" target="_blank" rel="noopener noreferrer">ConsoleMods – Getting Started</a> (تقييم الإصدارات ومعلومات DNS).</li>
+            <li><a href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener noreferrer">GoldHEN – الإصدارات الرسمية على GitHub</a> (التوافق والتغييرات).</li>
+            <li><a href="https://consolemods.org/wiki/PS4:Blocking_OFW_Updates" target="_blank" rel="noopener noreferrer">ConsoleMods – Blocking OFW Updates</a> (حدود استخدام DNS).</li>
+        </ul>
+    </div>
+
+    <p class="last-updated">آخر مراجعة للمعلومات: 2 ديسمبر 2026 — قد تتغير الاستضافات والأدوات بعد هذا التاريخ.</p>
+</div>
 </body>
 </html>
