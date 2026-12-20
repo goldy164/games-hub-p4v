@@ -6,19 +6,19 @@
     <title>تعديل PS4 - إصدار 5.05 - GameHub</title>
     <style>
         :root {
-            --bg-color: #0b0f19;
-            --card-bg: #111827;
+            --bg-color: #0e090a;
+            --card-bg: #191012;
             --text-main: #f3f4f6;
             --text-muted: #9ca3af;
-            --accent: #3b82f6;
-            --accent-glow: rgba(59, 130, 246, 0.2);
-            --border: #1f2937;
+            --accent: #ef4444;
+            --accent-glow: rgba(239, 68, 68, 0.2);
+            --border: #2e1a1e;
             --warning-bg: rgba(234, 179, 8, 0.1);
             --warning-border: #eab308;
-            --thanks-bg: rgba(59, 130, 246, 0.1);
-            --thanks-border: #3b82f6;
-            --guide-alert-bg: rgba(59, 130, 246, 0.15);
-            --guide-alert-border: #3b82f6;
+            --thanks-bg: rgba(239, 68, 68, 0.1);
+            --thanks-border: #ef4444;
+            --guide-alert-bg: rgba(239, 68, 68, 0.15);
+            --guide-alert-border: #ef4444;
             --success-bg: rgba(34, 197, 94, 0.1);
             --success-border: #22c55e;
         }
@@ -48,19 +48,19 @@
             display: flex; justify-content: space-between; align-items: center;
             flex-wrap: wrap; gap: 10px;
         }
-        .guide-alert p { color: #93c5fd; margin: 0; font-weight: 500; }
+        .guide-alert p { color: #fca5a5; margin: 0; font-weight: 500; }
         .guide-alert a {
             background: var(--accent); color: white; padding: 8px 16px;
             border-radius: 6px; text-decoration: none; font-size: .9rem;
         }
-        .guide-alert a:hover, .btn-link:hover { background: #2563eb; }
+        .guide-alert a:hover, .btn-link:hover { background: #dc2626; }
         .thanks-box, .reassurance-box, .success-box, .content-box {
             border-radius: 12px; padding: 20px; margin-bottom: 25px;
         }
         .thanks-box {
-            background: var(--thanks-bg); border: 1px solid var(--thanks-border); color: #93c5fd;
+            background: var(--thanks-bg); border: 1px solid var(--thanks-border); color: #fca5a5;
         }
-        .thanks-box h3 { margin-bottom: 8px; color: #60a5fa; }
+        .thanks-box h3 { margin-bottom: 8px; color: #f87171; }
         .reassurance-box {
             background: var(--warning-bg); border: 1px solid var(--warning-border); color: #fde047;
         }
@@ -78,8 +78,8 @@
         p { margin-bottom: 10px; }
         strong { color: var(--text-main); }
         code {
-            background: #1f2937; padding: 2px 6px; border-radius: 4px;
-            color: #60a5fa; font-family: monospace; direction: ltr; display: inline-block;
+            background: #2e1a1e; padding: 2px 6px; border-radius: 4px;
+            color: #f87171; font-family: monospace; direction: ltr; display: inline-block;
         }
         a { overflow-wrap: anywhere; }
         .btn-link {
@@ -88,7 +88,7 @@
             margin-top: 10px; font-weight: bold; transition: background-color .2s, box-shadow .2s;
         }
         .btn-link:hover { box-shadow: 0 0 15px var(--accent-glow); }
-        .source-links a { color: #93c5fd; }
+        .source-links a { color: #fca5a5; }
         .last-updated { color: var(--text-muted); font-size: .9rem; text-align: center; margin: 25px 0 10px; }
         @media (max-width: 600px) {
             body { padding: 12px; }
@@ -162,28 +162,28 @@
     </div>
 
     <!-- قسم DNS المفصل وحجب تحديثات النظام -->
-        <div class="dns-detailed-card" style="background-color:#111827;border:1px solid #1f2937;border-radius:12px;padding:24px;margin:28px 0;text-align:right;line-height:1.8;color:#f3f4f6;">
-            <h2 style="color:#3b82f6;font-size:1.45rem;margin:0 0 12px 0;">🛡️ 4. إعدادات الـ DNS وأرقامه وحجب التحديثات (شرح مفصل)</h2>
+        <div class="dns-detailed-card" style="background-color:#191012;border:1px solid #2e1a1e;border-radius:12px;padding:24px;margin:28px 0;text-align:right;line-height:1.8;color:#f3f4f6;">
+            <h2 style="color:#ef4444;font-size:1.45rem;margin:0 0 12px 0;">🛡️ 4. إعدادات الـ DNS وأرقامه وحجب التحديثات (شرح مفصل)</h2>
             <p style="color:#9ca3af;margin:0 0 16px 0;font-size:0.95rem;">
                 الغرض من الـ DNS المخصص هو منع جهاز PS4 من الوصول لخوادم تحديثات Sony قدر الإمكان أثناء اتصالك بالإنترنت أو فتح الاستضافات. أدخل الأرقام بدقة حسب الخطوات التالية:
             </p>
 
             <h3 style="color:#ffffff;font-size:1.1rem;margin:14px 0 8px 0;">أ. أرقام الـ DNS الموصى بها</h3>
-            <div style="background:#0b0f19;border:1px solid #1f2937;border-radius:8px;padding:14px 18px;margin-bottom:16px;font-size:0.96rem;">
+            <div style="background:#0e090a;border:1px solid #2e1a1e;border-radius:8px;padding:14px 18px;margin-bottom:16px;font-size:0.96rem;">
                 <p style="margin:0 0 10px 0;">
                     <strong style="color:#10b981;">✅ الخيار الأساسي المفضل (Nomadic DNS):</strong><br>
-                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 8px;border-radius:4px;color:#93c5fd;">62.210.38.117</code><br>
-                    Secondary DNS: <span style="color:#9ca3af;">اتركه فارغاً أو</span> <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 8px;border-radius:4px;color:#93c5fd;">0.0.0.0</code>
+                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">62.210.38.117</code><br>
+                    Secondary DNS: <span style="color:#9ca3af;">اتركه فارغاً أو</span> <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">0.0.0.0</code>
                 </p>
                 <p style="margin:0 0 10px 0;">
                     <strong style="color:#f59e0b;">🟡 بديل إضافي (إذا لم يعمل الأول على شبكتك):</strong><br>
-                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 8px;border-radius:4px;color:#93c5fd;">45.56.67.85</code><br>
-                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 8px;border-radius:4px;color:#93c5fd;">62.210.38.117</code>
+                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">45.56.67.85</code><br>
+                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">62.210.38.117</code>
                 </p>
                 <p style="margin:0;">
                     <strong style="color:#9ca3af;">⚪ بديل Al-Azif القديم (قد يواجه قيود وصول في بعض الشبكات):</strong><br>
-                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 8px;border-radius:4px;color:#93c5fd;">165.227.83.145</code><br>
-                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 8px;border-radius:4px;color:#93c5fd;">192.241.221.79</code>
+                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">165.227.83.145</code><br>
+                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">192.241.221.79</code>
                 </p>
             </div>
 
@@ -203,7 +203,7 @@
 
             <h3 style="color:#ffffff;font-size:1.1rem;margin:14px 0 8px 0;">ج. كيف تتأكد أن الـ DNS يعمل وما هي حدوده؟</h3>
             <ul style="margin:0;padding-right:22px;color:#e5e7eb;font-size:0.95rem;">
-                <li><strong>مؤشر الحجب:</strong> إذا حصل الجهاز على IP Address وفشل الاتصال بخدمات Sony/الإنترنت العادي، فهذا يعني غالباً أن الحجب يعمل. (وللعزل الكامل على الشبكة المحلية بدون إنترنت في طرق مثل Vue يمكن استخدام <code style="direction:ltr;unicode-bidi:embed;background:#1f2937;padding:2px 6px;border-radius:4px;color:#93c5fd;">127.0.0.2</code>).</li>
+                <li><strong>مؤشر الحجب:</strong> إذا حصل الجهاز على IP Address وفشل الاتصال بخدمات Sony/الإنترنت العادي، فهذا يعني غالباً أن الحجب يعمل. (وللعزل الكامل على الشبكة المحلية بدون إنترنت في طرق مثل Vue يمكن استخدام <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 6px;border-radius:4px;color:#fca5a5;">127.0.0.2</code>).</li>
                 <li><strong>تحذير مهم:</strong> الـ DNS <strong>ليس ضماناً 100%</strong>؛ قد تتجاوز بعض شركات الإنترنت أو الراوترات إعدادات DNS المخصصة، وتغيير الشبكة قد يعيد الإعدادات للافتراضي.</li>
                 <li>بعد تفعيل الـ GoldHEN، يُنصح بتعطيل التحديثات أيضاً من إعداداته الداخلية أو حذف أي ملف تحديث تم تحميله مسبقاً إن ظهر، ولا توافق أبداً على أي رسالة تحديث للنظام.</li>
             </ul>
