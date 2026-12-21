@@ -1,0 +1,430 @@
+/* GameHub - Official PS4 Console UI Theme (PlayStation Blue) */
+:root {
+    --ps-bg-deep: #02081c;
+    --ps-bg-mid: #06215c;
+    --ps-bg-glow: #0b4db8;
+    --ps-blue: #0070d1;
+    --ps-blue-bright: #2ea8ff;
+    --ps-blue-soft: #9bd0ff;
+    --ps-glass: rgba(8, 24, 58, 0.58);
+    --ps-glass-hover: rgba(12, 42, 98, 0.78);
+    --ps-glass-strong: rgba(5, 16, 42, 0.76);
+    --ps-border: rgba(110, 185, 255, 0.22);
+    --ps-border-focus: #ffffff;
+    --ps-text: #f5f9ff;
+    --ps-muted: #b3c8e6;
+    --ps-ok: #2ee59d;
+    --ps-warn: #ffd166;
+    --ps-err: #ff6b6b;
+    --ps-shadow: 0 18px 42px rgba(0, 8, 30, 0.55);
+    --ps-radius: 18px;
+    --ps-radius-sm: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background-color: var(--ps-bg-deep);
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif;
+    background:
+        radial-gradient(ellipse 90% 60% at 80% 10%, rgba(0, 140, 255, 0.36) 0%, rgba(0, 70, 170, 0.14) 42%, transparent 72%),
+        radial-gradient(ellipse 80% 55% at 15% 85%, rgba(0, 92, 220, 0.28) 0%, transparent 65%),
+        linear-gradient(145deg, #02081c 0%, #051b4d 45%, #07337a 75%, #020a24 100%);
+    background-attachment: fixed;
+    color: var(--ps-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 26px 22px 34px;
+    line-height: 1.75;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Soft PS4-style flowing wave accent (pure CSS, zero lag on PS4 browser) */
+body::before {
+    content: "";
+    position: fixed;
+    top: -18%;
+    left: -12%;
+    right: -12%;
+    height: 62%;
+    background: radial-gradient(ellipse 65% 40% at 50% 50%, rgba(46, 168, 255, 0.22) 0%, rgba(0, 112, 209, 0.08) 50%, transparent 78%);
+    pointer-events: none;
+    z-index: 0;
+    animation: psWave 14s ease-in-out infinite alternate;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    bottom: -22%;
+    left: -15%;
+    right: -15%;
+    height: 48%;
+    background: radial-gradient(ellipse 75% 45% at 40% 50%, rgba(0, 132, 255, 0.16) 0%, transparent 72%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes psWave {
+    0% { transform: translateY(0) scaleX(1); opacity: 0.85; }
+    100% { transform: translateY(28px) scaleX(1.06); opacity: 1; }
+}
+
+.dev-banner,
+.container,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* Top PS4 System Bar / Dev Banner */
+.dev-banner {
+    background: rgba(3, 14, 38, 0.62) !important;
+    border: 1px solid var(--ps-border) !important;
+    border-radius: 999px !important;
+    padding: 9px 22px !important;
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--ps-blue-soft) !important;
+    max-width: 1020px !important;
+    width: 100%;
+    margin: 0 auto 22px !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(8px);
+}
+
+.dev-banner span {
+    color: #ffffff !important;
+    font-weight: 700;
+}
+
+/* Main Console Content Area */
+.container {
+    max-width: 1020px !important;
+    width: 100%;
+    margin: 0 auto;
+    flex: 1;
+}
+
+/* Top Navigation Pill Bar */
+nav {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 28px !important;
+    background: var(--ps-glass-strong) !important;
+    border: 1px solid var(--ps-border) !important;
+    border-radius: 999px !important;
+    margin: 0 auto 38px !important;
+    box-shadow: 0 12px 32px rgba(0, 6, 26, 0.45);
+    backdrop-filter: blur(10px);
+    gap: 16px;
+}
+
+.logo {
+    font-size: 1.38rem !important;
+    font-weight: 700;
+    color: #ffffff !important;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    text-shadow: 0 0 16px rgba(46, 168, 255, 0.55);
+}
+
+.logo:hover {
+    color: var(--ps-blue-soft) !important;
+}
+
+.back-btn {
+    color: var(--ps-text) !important;
+    background: rgba(0, 112, 209, 0.24) !important;
+    border: 1px solid rgba(110, 185, 255, 0.38) !important;
+    padding: 7px 18px !important;
+    border-radius: 999px !important;
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    transition: all 0.22s ease;
+    white-space: nowrap;
+}
+
+.back-btn:hover {
+    background: var(--ps-blue) !important;
+    border-color: #ffffff !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 18px rgba(46, 168, 255, 0.55);
+}
+
+/* Headings */
+h1 {
+    font-size: clamp(2rem, 4vw, 2.85rem) !important;
+    font-weight: 700;
+    color: #ffffff !important;
+    margin-bottom: 12px !important;
+    text-shadow: 0 4px 24px rgba(0, 112, 209, 0.45);
+    letter-spacing: 0.2px;
+}
+
+h2 {
+    color: #ffffff !important;
+}
+
+h3 {
+    color: var(--ps-blue-soft) !important;
+}
+
+p.subtitle,
+.subtitle {
+    color: var(--ps-muted) !important;
+    font-size: 1.12rem !important;
+    margin-bottom: 34px !important;
+    font-weight: 400;
+}
+
+/* PS4 Home Detector Box */
+.ua-detector-box {
+    background: var(--ps-glass-strong) !important;
+    border: 1px solid var(--ps-border) !important;
+    border-radius: var(--ps-radius) !important;
+    padding: 18px 26px !important;
+    margin: 0 auto 38px !important;
+    color: var(--ps-blue-soft) !important;
+    box-shadow: var(--ps-shadow);
+    backdrop-filter: blur(10px);
+    max-width: 680px !important;
+}
+
+.ua-detector-box span {
+    color: #ff8080 !important;
+}
+
+.ua-detector-box span.ps-active {
+    color: var(--ps-ok) !important;
+}
+
+/* PS4 XMB Tile Grids */
+.sections-grid,
+.versions-grid,
+.guides-grid,
+.video-grid,
+.grid,
+.cards-grid,
+.links-grid,
+.games-grid {
+    display: grid;
+    gap: 24px !important;
+    margin-bottom: 36px;
+}
+
+/* PS4 Focusable Glass Tiles & Cards */
+.section-card,
+.version-card,
+.guide-card,
+.card,
+.step-card,
+.info-box,
+.warning-box,
+.note-box,
+.alert-box,
+.feature-card,
+.video-card,
+.error-card,
+.dns-box,
+.host-card,
+.dns-detailed-card,
+.unified-notes-card {
+    background: var(--ps-glass) !important;
+    border: 1px solid var(--ps-border) !important;
+    border-radius: var(--ps-radius) !important;
+    box-shadow: 0 12px 30px rgba(0, 8, 28, 0.38) !important;
+    backdrop-filter: blur(10px);
+    transition: transform 0.24s ease, border-color 0.24s ease, background-color 0.24s ease, box-shadow 0.24s ease;
+    color: var(--ps-text) !important;
+}
+
+.section-card,
+.version-card,
+.guide-card,
+.video-card,
+.feature-card,
+.error-card {
+    padding: 30px 26px !important;
+}
+
+.section-card:hover,
+.version-card:hover,
+.guide-card:hover,
+.video-card:hover,
+.card:hover,
+.feature-card:hover,
+.error-card:hover {
+    transform: translateY(-6px) scale(1.012);
+    background: var(--ps-glass-hover) !important;
+    border-color: var(--ps-border-focus) !important;
+    box-shadow: 0 0 0 2px rgba(46, 168, 255, 0.55), 0 18px 42px rgba(0, 12, 46, 0.65) !important;
+}
+
+.section-card p,
+.version-card p,
+.guide-card p,
+.card p,
+.video-card p,
+.error-card p {
+    color: var(--ps-muted) !important;
+}
+
+/* Inner dark code/info containers inside DNS & Notes cards */
+.dns-detailed-card > div,
+.unified-notes-card > div {
+    background: rgba(2, 10, 30, 0.62) !important;
+    border: 1px solid rgba(110, 185, 255, 0.22) !important;
+    border-radius: var(--ps-radius-sm) !important;
+}
+
+code {
+    background: rgba(0, 112, 209, 0.28) !important;
+    border: 1px solid rgba(110, 185, 255, 0.3) !important;
+    color: #d6ecff !important;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-family: Consolas, Monaco, 'Courier New', monospace;
+}
+
+/* Lists readability */
+ul, ol {
+    color: #e6f0ff;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Buttons (PlayStation Action Pills) */
+.card-btn,
+.btn,
+.host-btn,
+.action-btn,
+.link-btn,
+.video-btn,
+a.button,
+button.btn-yes,
+button.btn-no {
+    border-radius: 999px !important;
+    font-weight: 700 !important;
+    transition: all 0.22s ease !important;
+    border: 1px solid rgba(255, 255, 255, 0.22) !important;
+}
+
+.card-btn,
+.btn,
+.host-btn,
+.action-btn,
+.link-btn,
+.video-btn,
+a.button {
+    background: linear-gradient(135deg, #0070d1 0%, #00a2ff 100%) !important;
+    color: #ffffff !important;
+    padding: 11px 24px !important;
+    box-shadow: 0 8px 22px rgba(0, 112, 209, 0.4) !important;
+    text-decoration: none;
+}
+
+.card-btn:hover,
+.btn:hover,
+.host-btn:hover,
+.action-btn:hover,
+.link-btn:hover,
+.video-btn:hover,
+a.button:hover {
+    background: linear-gradient(135deg, #0080ee 0%, #44baff 100%) !important;
+    border-color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 0 22px rgba(46, 168, 255, 0.65) !important;
+}
+
+.btn-yes {
+    background: linear-gradient(135deg, #059669, #10b981) !important;
+    color: #ffffff !important;
+    padding: 8px 22px !important;
+}
+
+.btn-no {
+    background: linear-gradient(135deg, #b91c1c, #ef4444) !important;
+    color: #ffffff !important;
+    padding: 8px 22px !important;
+}
+
+/* Status Badges */
+.badge-stable {
+    background: rgba(16, 185, 129, 0.16) !important;
+    color: #6ee7b7 !important;
+    border: 1px solid rgba(110, 231, 183, 0.35) !important;
+    border-radius: 999px !important;
+    padding: 5px 14px !important;
+    font-weight: 600;
+}
+
+.badge-warning {
+    background: rgba(245, 158, 11, 0.16) !important;
+    color: #fde68a !important;
+    border: 1px solid rgba(253, 230, 138, 0.35) !important;
+    border-radius: 999px !important;
+    padding: 5px 14px !important;
+    font-weight: 600;
+}
+
+/* Links inside content cards */
+a:not(.logo):not(.back-btn):not(.section-card):not(.version-card):not(.card-btn):not(.btn):not(.host-btn):not(.action-btn):not(.link-btn):not(.video-btn):not(.button) {
+    color: var(--ps-blue-soft);
+}
+
+a:not(.logo):not(.back-btn):not(.section-card):not(.version-card):not(.card-btn):not(.btn):not(.host-btn):not(.action-btn):not(.link-btn):not(.video-btn):not(.button):hover {
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 16px 6px !important;
+    color: var(--ps-muted) !important;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(110, 185, 255, 0.18) !important;
+    margin-top: 40px !important;
+    max-width: 1020px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Mobile & Small Screen Polish */
+@media (max-width: 640px) {
+    body {
+        padding: 14px 12px 24px;
+    }
+    nav {
+        padding: 12px 16px !important;
+        border-radius: 18px !important;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .dev-banner {
+        border-radius: 14px !important;
+        font-size: 0.8rem;
+    }
+    .section-card,
+    .version-card,
+    .guide-card,
+    .dns-detailed-card,
+    .unified-notes-card {
+        padding: 20px 18px !important;
+    }
+}

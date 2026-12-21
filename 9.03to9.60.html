@@ -6,19 +6,19 @@
     <title>تعديل PS4 - إصدارات 9.00 إلى 9.60 - GameHub</title>
     <style>
         :root {
-            --bg-color: #0e090a;
-            --card-bg: #191012;
+            --bg-color: #02081c;
+            --card-bg: #08183a;
             --text-main: #f3f4f6;
             --text-muted: #9ca3af;
-            --accent: #ef4444;
-            --accent-glow: rgba(239, 68, 68, 0.2);
-            --border: #2e1a1e;
+            --accent: #2ea8ff;
+            --accent-glow: rgba(46, 168, 255, 0.2);
+            --border: #1e3a6e;
             --warning-bg: rgba(234, 179, 8, 0.1);
             --warning-border: #eab308;
-            --thanks-bg: rgba(239, 68, 68, 0.1);
-            --thanks-border: #ef4444;
-            --guide-alert-bg: rgba(239, 68, 68, 0.15);
-            --guide-alert-border: #ef4444;
+            --thanks-bg: rgba(46, 168, 255, 0.1);
+            --thanks-border: #2ea8ff;
+            --guide-alert-bg: rgba(46, 168, 255, 0.15);
+            --guide-alert-border: #2ea8ff;
         }
 
         * {
@@ -94,7 +94,7 @@
         }
 
         .guide-alert p {
-            color: #fca5a5;
+            color: #9bd0ff;
             margin: 0;
             font-weight: 500;
         }
@@ -110,7 +110,7 @@
         }
 
         .guide-alert a:hover {
-            background-color: #dc2626;
+            background-color: #0070d1;
         }
 
         .thanks-box {
@@ -119,12 +119,12 @@
             border-radius: 12px;
             padding: 20px;
             margin-bottom: 25px;
-            color: #fca5a5;
+            color: #9bd0ff;
         }
 
         .thanks-box h3 {
             margin-bottom: 8px;
-            color: #f87171;
+            color: #7cc4ff;
         }
 
         .reassurance-box {
@@ -170,10 +170,10 @@
         }
 
         code {
-            background-color: #2e1a1e;
+            background-color: #1e3a6e;
             padding: 2px 6px;
             border-radius: 4px;
-            color: #f87171;
+            color: #7cc4ff;
             font-family: monospace;
         }
 
@@ -190,10 +190,11 @@
         }
 
         .btn-link:hover {
-            background-color: #dc2626;
+            background-color: #0070d1;
             box-shadow: 0 0 15px var(--accent-glow);
         }
     </style>
+    <link rel="stylesheet" href="ps4-ui.css">
 </head>
 <body>
 
@@ -233,28 +234,28 @@
 
         <!-- الخطوة الثانية: فتح الإنترنت بأمان وقفل التحديثات -->
         <!-- قسم DNS المفصل وحجب تحديثات النظام -->
-        <div class="dns-detailed-card" style="background-color:#191012;border:1px solid #2e1a1e;border-radius:12px;padding:24px;margin:28px 0;text-align:right;line-height:1.8;color:#f3f4f6;">
-            <h2 style="color:#ef4444;font-size:1.45rem;margin:0 0 12px 0;">🛡️ 2. إعدادات الـ DNS وأرقامه وحجب التحديثات (شرح مفصل)</h2>
+        <div class="dns-detailed-card" style="background-color:#08183a;border:1px solid #1e3a6e;border-radius:12px;padding:24px;margin:28px 0;text-align:right;line-height:1.8;color:#f3f4f6;">
+            <h2 style="color:#2ea8ff;font-size:1.45rem;margin:0 0 12px 0;">🛡️ 2. إعدادات الـ DNS وأرقامه وحجب التحديثات (شرح مفصل)</h2>
             <p style="color:#9ca3af;margin:0 0 16px 0;font-size:0.95rem;">
                 الغرض من الـ DNS المخصص هو منع جهاز PS4 من الوصول لخوادم تحديثات Sony قدر الإمكان أثناء اتصالك بالإنترنت أو فتح الاستضافات. أدخل الأرقام بدقة حسب الخطوات التالية:
             </p>
 
             <h3 style="color:#ffffff;font-size:1.1rem;margin:14px 0 8px 0;">أ. أرقام الـ DNS الموصى بها</h3>
-            <div style="background:#0e090a;border:1px solid #2e1a1e;border-radius:8px;padding:14px 18px;margin-bottom:16px;font-size:0.96rem;">
+            <div style="background:#02081c;border:1px solid #1e3a6e;border-radius:8px;padding:14px 18px;margin-bottom:16px;font-size:0.96rem;">
                 <p style="margin:0 0 10px 0;">
                     <strong style="color:#10b981;">✅ الخيار الأساسي المفضل (Nomadic DNS):</strong><br>
-                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">62.210.38.117</code><br>
-                    Secondary DNS: <span style="color:#9ca3af;">اتركه فارغاً أو</span> <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">0.0.0.0</code>
+                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 8px;border-radius:4px;color:#9bd0ff;">62.210.38.117</code><br>
+                    Secondary DNS: <span style="color:#9ca3af;">اتركه فارغاً أو</span> <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 8px;border-radius:4px;color:#9bd0ff;">0.0.0.0</code>
                 </p>
                 <p style="margin:0 0 10px 0;">
                     <strong style="color:#f59e0b;">🟡 بديل إضافي (إذا لم يعمل الأول على شبكتك):</strong><br>
-                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">45.56.67.85</code><br>
-                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">62.210.38.117</code>
+                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 8px;border-radius:4px;color:#9bd0ff;">45.56.67.85</code><br>
+                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 8px;border-radius:4px;color:#9bd0ff;">62.210.38.117</code>
                 </p>
                 <p style="margin:0;">
                     <strong style="color:#9ca3af;">⚪ بديل Al-Azif القديم (قد يواجه قيود وصول في بعض الشبكات):</strong><br>
-                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">165.227.83.145</code><br>
-                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 8px;border-radius:4px;color:#fca5a5;">192.241.221.79</code>
+                    Primary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 8px;border-radius:4px;color:#9bd0ff;">165.227.83.145</code><br>
+                    Secondary DNS: <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 8px;border-radius:4px;color:#9bd0ff;">192.241.221.79</code>
                 </p>
             </div>
 
@@ -274,7 +275,7 @@
 
             <h3 style="color:#ffffff;font-size:1.1rem;margin:14px 0 8px 0;">ج. كيف تتأكد أن الـ DNS يعمل وما هي حدوده؟</h3>
             <ul style="margin:0;padding-right:22px;color:#e5e7eb;font-size:0.95rem;">
-                <li><strong>مؤشر الحجب:</strong> إذا حصل الجهاز على IP Address وفشل الاتصال بخدمات Sony/الإنترنت العادي، فهذا يعني غالباً أن الحجب يعمل. (وللعزل الكامل على الشبكة المحلية بدون إنترنت في طرق مثل Vue يمكن استخدام <code style="direction:ltr;unicode-bidi:embed;background:#2e1a1e;padding:2px 6px;border-radius:4px;color:#fca5a5;">127.0.0.2</code>).</li>
+                <li><strong>مؤشر الحجب:</strong> إذا حصل الجهاز على IP Address وفشل الاتصال بخدمات Sony/الإنترنت العادي، فهذا يعني غالباً أن الحجب يعمل. (وللعزل الكامل على الشبكة المحلية بدون إنترنت في طرق مثل Vue يمكن استخدام <code style="direction:ltr;unicode-bidi:embed;background:#1e3a6e;padding:2px 6px;border-radius:4px;color:#9bd0ff;">127.0.0.2</code>).</li>
                 <li><strong>تحذير مهم:</strong> الـ DNS <strong>ليس ضماناً 100%</strong>؛ قد تتجاوز بعض شركات الإنترنت أو الراوترات إعدادات DNS المخصصة، وتغيير الشبكة قد يعيد الإعدادات للافتراضي.</li>
                 <li>بعد تفعيل الـ GoldHEN، يُنصح بتعطيل التحديثات أيضاً من إعداداته الداخلية أو حذف أي ملف تحديث تم تحميله مسبقاً إن ظهر، ولا توافق أبداً على أي رسالة تحديث للنظام.</li>
             </ul>
@@ -298,20 +299,20 @@
 
     
         <!-- ملاحظات سريعة ومصادر ومراجع (9.00 - 9.60) -->
-        <div class="unified-notes-card" style="background-color:#191012;border:1px solid #2e1a1e;border-radius:12px;padding:22px 24px;margin:24px 0;text-align:right;line-height:1.8;color:#f3f4f6;">
-            <h2 style="color:#ef4444;font-size:1.3rem;margin:0 0 10px 0;">ℹ️ ملاحظات سريعة لإصدار 9.00 - 9.60</h2>
+        <div class="unified-notes-card" style="background-color:#08183a;border:1px solid #1e3a6e;border-radius:12px;padding:22px 24px;margin:24px 0;text-align:right;line-height:1.8;color:#f3f4f6;">
+            <h2 style="color:#2ea8ff;font-size:1.3rem;margin:0 0 10px 0;">ℹ️ ملاحظات سريعة لإصدار 9.00 - 9.60</h2>
             <ul style="margin:0 0 18px 0;padding-right:22px;color:#e5e7eb;font-size:0.95rem;">
                 <li>التعديل مؤقت ويُعاد تفعيله من المتصفح بعد إعادة تشغيل الجهاز.</li>
                 <li>رسالة (Storage is full) لو ظهرت أثناء فتح الاستضافة طبيعية — اضغط OK حتى تكمل الصفحة تحميلها.</li>
                 <li>تأكد دايماً إن إصدار جهازك فعلاً بين 9.00 و9.60، وراجع توافق أحدث نسخة GoldHEN مع إصدارك.</li>
             </ul>
 
-            <h2 style="color:#ef4444;font-size:1.3rem;margin:0 0 10px 0;">📚 المصادر والمراجع</h2>
+            <h2 style="color:#2ea8ff;font-size:1.3rem;margin:0 0 10px 0;">📚 المصادر والمراجع</h2>
             <ul style="margin:0 0 12px 0;padding-right:22px;color:#e5e7eb;font-size:0.95rem;">
-                <li><a href="https://consolemods.org/wiki/PS4:Standard_Jailbreak" target="_blank" rel="noopener noreferrer" style="color:#fca5a5;text-decoration:none;">ConsoleMods – Standard Jailbreak</a></li>
-                <li><a href="https://consolemods.org/wiki/Ps4_getting_started" target="_blank" rel="noopener noreferrer" style="color:#fca5a5;text-decoration:none;">ConsoleMods – Getting Started</a></li>
-                <li><a href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener noreferrer" style="color:#fca5a5;text-decoration:none;">GoldHEN – الإصدارات الرسمية على GitHub</a></li>
-                <li><a href="https://consolemods.org/wiki/PS4:Blocking_OFW_Updates" target="_blank" rel="noopener noreferrer" style="color:#fca5a5;text-decoration:none;">ConsoleMods – Blocking OFW Updates</a></li>
+                <li><a href="https://consolemods.org/wiki/PS4:Standard_Jailbreak" target="_blank" rel="noopener noreferrer" style="color:#9bd0ff;text-decoration:none;">ConsoleMods – Standard Jailbreak</a></li>
+                <li><a href="https://consolemods.org/wiki/Ps4_getting_started" target="_blank" rel="noopener noreferrer" style="color:#9bd0ff;text-decoration:none;">ConsoleMods – Getting Started</a></li>
+                <li><a href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener noreferrer" style="color:#9bd0ff;text-decoration:none;">GoldHEN – الإصدارات الرسمية على GitHub</a></li>
+                <li><a href="https://consolemods.org/wiki/PS4:Blocking_OFW_Updates" target="_blank" rel="noopener noreferrer" style="color:#9bd0ff;text-decoration:none;">ConsoleMods – Blocking OFW Updates</a></li>
             </ul>
             <p style="margin:0;color:#9ca3af;font-size:0.88rem;">
                 آخر مراجعة للمعلومات: <strong>19 ديسمبر 2026</strong> — قد تتغير خيارات الاستضافات أو تحديثات الأدوات مع الوقت.
